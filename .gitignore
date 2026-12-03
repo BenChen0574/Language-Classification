@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+*.py[cod]
+.env
+.env.*
+/data/.common_voice/
+/data/chinese_china/
+/data/english/
+/data/spanish/
+/data/german/
+/data/italian/
+/data/french/
+/data/hindi/
+/data/arabic/
+/data/bengali/
+/data/portuguese/
