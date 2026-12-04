@@ -1,0 +1,10 @@
+data/*
+!data/*.py
+!data/README.md
+!data/common_voice_27.json
+features/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+._*
