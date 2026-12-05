@@ -1,0 +1,25 @@
+[project]
+name = "language-classification"
+version = "0.1.0"
+description = "Reproducible preparation and language classification of speech clips"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pandas==2.3.3",
+    "librosa==0.11.0",
+    "soundfile==0.13.1",
+    "scikit-learn==1.7.2",
+    "torch==2.15.0",
+    "transformers>=5.3,<6",
+    "huggingface-hub>=1,<2",
+    "matplotlib==3.10.7",
+    "ipykernel==6.30.1",
+    "rich==15.0.0",
+    "psutil==7.2.2",
+    "joblib==1.6.0",
+    "threadpoolctl==3.8.0",
+]
+
+[tool.uv]
+package = false

@@ -3,6 +3,7 @@ data/*
 !data/README.md
 !data/common_voice_27.json
 features/
+runs/
 .env
 __pycache__/
 .ipynb_checkpoints/
@@ -10,6 +11,8 @@ __pycache__/
 ._*
 __pycache__/
 .venv/
+.venv-preprocess/
+.cache/
 *.py[cod]
 .env
 .env.*
@@ -24,6 +27,4 @@ __pycache__/
 /data/arabic/
 /data/bengali/
 /data/portuguese/
-/data
-/tests
 

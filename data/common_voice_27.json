@@ -1,0 +1,44 @@
+{
+  "zh-CN": {
+    "id": "cmu5lcunh00qimh078sdd5so8",
+    "locale": "zh-CN",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - Chinese (China)",
+    "filename": "common-voice-scripted-speech-27-0-chines-b098f12c.tar.gz"
+  },
+  "en": {
+    "id": "cmu5jplf300nwmh07iqvk9leo",
+    "locale": "en",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - English",
+    "filename": "common-voice-scripted-speech-27-0-englis-e4a13e08.tar.gz"
+  },
+  "es": {
+    "id": "cmu5kitx700pemi073feoiqqu",
+    "locale": "es",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - Spanish",
+    "filename": "common-voice-scripted-speech-27-0-spanis-8d20e589.tar.gz"
+  },
+  "de": {
+    "id": "cmu5ktqhe00pgmh07p1xamabd",
+    "locale": "de",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - German",
+    "filename": "common-voice-scripted-speech-27-0-german-8b79e329.tar.gz"
+  },
+  "it": {
+    "id": "cmu5xagm300dyo1075qdhf20m",
+    "locale": "it",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - Italian",
+    "filename": "common-voice-scripted-speech-27-0-italia-5ca1c1b9.tar.gz"
+  },
+  "fr": {
+    "id": "cmu5kub4600pkmh078n7n5ogl",
+    "locale": "fr",
+    "release": "27.0",
+    "name": "Common Voice Scripted Speech 27.0 - French",
+    "filename": "common-voice-scripted-speech-27-0-french-8f46bf7c.tar.gz"
+  }
+}

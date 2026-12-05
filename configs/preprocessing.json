@@ -1,0 +1,27 @@
+{
+  "audio": {
+    "sample_rate": 16000,
+    "trim_top_db": 40.0,
+    "trim_margin_seconds": 0.15,
+    "minimum_seconds": 1.0,
+    "maximum_seconds": 10.0,
+    "trim_frame_length": 400,
+    "trim_hop_length": 160,
+    "resample_type": "soxr_hq",
+    "minimum_peak": 0.00001,
+    "minimum_centered_rms": 0.0000001,
+    "clipping_level": 0.999,
+    "clipping_warning_fraction": 0.001
+  },
+  "audio_workers": 8,
+  "mfcc_workers": 8,
+  "chunk_size": 500,
+  "xlsr": {
+    "model": "facebook/wav2vec2-xls-r-300m",
+    "revision": "1a640f32ac3e39899438a2931f9924c02f080a54",
+    "device": "auto",
+    "dtype": "auto",
+    "batch_size": 16,
+    "max_batch_seconds": 128.0
+  }
+}
